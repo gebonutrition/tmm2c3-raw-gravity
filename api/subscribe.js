@@ -121,7 +121,7 @@ export default async function handler(req, res) {
 	  success: true,
 	  amazonUrl:
 		amazonUrls[cleanSource] ||
-		"https://www.amazon.com/dp/B0GTWJ3K1R?maas=maas_adg_A901C78DB711B9CD58AF45E1149F65C6_afap_abs&ref_=aa_maas&tag=maas"
+		"https://www.amazon.com/dp/B0GTWJ3K1R?maas=maas_adg_EF836D7E9316F5005FD796CC068EFD49_afap_abs&ref_=aa_maas&tag=maas"
 	});
 
   } catch (error) {
